@@ -1,0 +1,369 @@
+
+
+#myID1 {
+text-align:center;
+  font-family: Copperplate, Papyrus, fantasy;
+padding: 10px;
+margin-bottom: 30px;
+}
+body{
+background-color:Gainsboro}
+
+#Baden1{  
+  background-color:indianred;
+  padding:3px;
+  margin:5px;
+  font-size:28px;
+  color:white;
+}
+
+
+#Baden {
+  text-align: center;
+  background-image: url("https://www.baden-wuerttemberg.de/fileadmin/_processed_/c/1/csm_Gro%C3%9Fes_Landeswappen_BadenWuerttemberg_2434x1310_1736e7a4fb.jpg");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Bayern{
+  text-align: center;
+  background-image: url("https://www.fahnenwelt.com/images/product_images/original_images/50080428_0.jpg");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Bayern1{  
+  background-color:LightSeaGreen;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:white;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Berlin{
+  text-align: center;
+  background-image: url("https://www.lernspass-fuer-kinder.de/assets/old_stuff/wappen/fl_berlin.png");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Berlin1{  
+  background-color:white;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:black;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Bradenburg{
+  text-align: center;
+  background-image: url("https://m.media-amazon.com/images/I/71H8kHDEUYL._AC_UF894,1000_QL80_.jpg");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Bradenburg1{  
+  background-color:FireBrick;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:Moccasin;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Bremen{
+  text-align: center;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/1/1f/Grosses_Wappen_Bremen.png");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Bremen1{  
+  background-color:FireBrick;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:Moccasin;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Hamburg{
+  text-align: center;
+  background-image: url("https://www.hamburg.de/resource/image/30902/landscape_ratio16x9/1280/720/3cb15247db715ece6401531dbf13bdaa/069AAC17D1E53BCE097112A5FF00A28B/hamburg-fahne-2362x1539.gif");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Hamburg1{  
+  background-color:FireBrick;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:White;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Hessen{
+  text-align: center;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Coat_of_arms_of_Hesse.svg/250px-Coat_of_arms_of_Hesse.svg.png");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Hessen1{  
+  background-color:White;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:IndianRed;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Mecklenburg{
+  text-align: center;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Coat_of_arms_of_Mecklenburg-Western_Pomerania_%28great%29.svg/250px-Coat_of_arms_of_Mecklenburg-Western_Pomerania_%28great%29.svg.png");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Mecklenburg1{  
+  background-color:FireBrick;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:Moccasin;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Niedersachsen{
+  text-align: center;
+  background-image: url("https://www.niedersachsen.de/assets/image/736/17813");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Niedersachsen1{  
+  background-color:FireBrick;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:White;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#NRW{
+  text-align: center;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Coat_of_arms_of_North_Rhine-Westphalia.svg/1280px-Coat_of_arms_of_North_Rhine-Westphalia.svg.png");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#NRW1{  
+  background-color:MediumSeaGreen;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:FireBrick;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Rheinland{
+  text-align: center;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/8/89/Coat_of_arms_of_Rhineland-Palatinate.svg");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Rheinland1{  
+  background-color:FireBrick;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:Moccasin;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Saarland{
+  text-align: center;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Wappen_des_Saarlands.svg/1280px-Wappen_des_Saarlands.svg.png");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Saarland1{  
+  background-color:FireBrick;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:Moccasin;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Sachsen{
+  text-align: center;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Coat_of_arms_of_Saxony.svg/250px-Coat_of_arms_of_Saxony.svg.png");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Sachsen1{  
+  background-color:SeaGreen;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:Moccasin;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Anhalt{
+  text-align: center;
+  background-image: url("https://www.fahnenmast.com/media/4c/cf/48/1695897797/landesflagge-sachsen-anhalt-png.png");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Anhalt1{  
+  background-color:Gold;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:Black;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Schleswig{
+  text-align: center;
+  background-image: url("https://www.nauticware.de/images/product_images/popup_images/dvsh20w.jpg");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Schleswig1{  
+  background-color:SteelBlue;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:Moccasin;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+#Thueringen{
+  text-align: center;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Coat_of_arms_of_Thuringia.svg/250px-Coat_of_arms_of_Thuringia.svg.png");
+  border: 2px solid black;
+  font-size:20px;
+}
+
+#Thueringen1{  
+  background-color:LightSkyBlue;
+  padding:3px;
+  margin:10px;
+  font-size:28px;
+  color:Tomato;
+  margin-left:5px;
+  margin-right:5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container{
+  border:1px solid black;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items: center;
+  padding-top: 45px;
+  padding-bottom: 45px;
+  margin-top:30px;
+}
+
+.container div{
+  background-size:cover;
+  min-width:300px;
+  min-height:300px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-right: 20px;
+  margin-left: 20px;
+  margin-bottom: 70px;
+}
+
+#footer{
+   font-family: Garamond, serif;
+   display:flex;
+   padding:30px;
+   text-align:center;
+   justify-content:center;
+   font-size:20px;
+
+}
+
+#impressum{
+   border: 1px solid black;
+   margin-left:700px;
+   float:right;
+   text-align:center;
+   padding:10px;
+   background-color:LightGray;
+   color:indianred;
+}
+
+#infos{
+   border: 1px solid black;
+   margin-left:20px;  
+   float:right;
+   padding:10px;
+   background-color:LightGray;
+   color:indianred;
+}
+
+.beschreibung{
+   width:100%;
+   font-family: Geramond,serif;
+   text-align:center;
+   font-size:20px;
+   
+}
+
+.ortschild{
+   background-color:yellow;
+   padding:10px;
+   border: 3px solid black;
+   text-align:center;
+   justify-content:center;
+   margin-left:600px;
+   margin-right:600px;
+   margin-top:20px;
+ }
+
+#aussensicht{
+   margin-top:100px;
+   font-size:21px;
+}
